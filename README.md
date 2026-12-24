@@ -1,49 +1,49 @@
-# community_waste_management_system
-A proposed system for reporting and managing illegal waste dumping in communities
-# PROG101-Assignment1-ibrahimconteh-905007206
-## community waste collection and reporting system
-- **Student Name:** Ibrahim Conteh
-- **Student ID:** [905007206]
-- **Module:** PROG101 – Programming Logic
-- **Lecturer:** Mr. Amadu kamara
-- **Institution:** Limkokwing University of Creative Technology, Sierra Leone
+
+# PROG101 Assignment 1
+
+## Project Title
+**Waste Management and Illegal Dumping in Freetown**
 
 ## 1. Introduction
+Illegal dumping of waste is a major environmental problem in many communities in Freetown. It contributes to unhealthy surroundings, environmental pollution and the spread of diseases.
 
-Illegal waste dumping is a major environmental problem in many communities in Freetown. It can cause environmental pollution, blocked drainage systems and health risks.
+This project proposes a simple Community Waste Reporting System to help community members report illegal dumping activities.
 
-This project proposes a Community Waste Collection and Reporting System to help residents report waste-related problems and allow authorised officers to manage those reports.
-
-## 2. Project Aim
-
-To design a simple system that allows community members to report illegal dumping and check the progress of their reports.
+## 2. Problem Statement
+Many communities experience illegal dumping because of poor waste disposal practices and a lack of public awareness. There is also a need for a simple way to report dumping locations and inform the responsible waste management team.
 
 ## 3. Project Objectives
+- To encourage proper waste disposal.
+- To allow community members to report illegal dumping.
+- To record the location and type of waste reported.
+- To improve communication with responsible waste management teams.
+- To promote a cleaner and healthier environment.
 
-- Allow residents to submit waste complaints.
-- Generate a unique report number for each complaint.
-- Store submitted reports with a pending status.
-- Allow residents to check report status.
-- Enable authorised officers to update report status.
+## 4. Proposed Solution
+The proposed system allows a community member to submit a report containing the dumping location and type of waste. The system records the report, assigns it a pending status and notifies the responsible waste management team.
 
-## 4. Main System Features
+## 5. Pseudocode Solution
 
-1. Submit a waste complaint.
-2. Receive a unique report number.
-3. Check the status of a complaint.
-4. Allow authorised officers to update reports.
+![Pseudocode Solution](Pseudocode_Solution.png)
 
-## 5. Project Scope
+## 6. Flowchart Solution
 
-This project focuses on the design and logical structure of a proposed waste-reporting system. It demonstrates programming concepts such as input, output, validation, selection, repetition and modular programming.
+Flowchart screenshot to be added after completion.
 
-## 6. Repository Contents
+## 7. Rationale
 
-Project files and supporting documentation will be organised in this repository as they are completed.
+### Rationale Page 1
 
-## 7. Expected Outcome
+![Rationale Page 1](Rationale_Page_1.png)
 
-The proposed system is expected to make waste reporting more organised, improve communication about illegal dumping and support better community waste management.
+### Rationale Page 2
 
----
-**PROG101 – Programming Logic Assignment**
+![Rationale Page 2](Rationale_Page_2.png)
+
+## 8. Conclusion
+The proposed Community Waste Reporting System provides a simple approach to reporting illegal dumping. It aims to encourage community participation, improve waste management communication and promote a cleaner environment.
+
+## 9. Repository Contents
+This repository contains the pseudocode solution, rationale pages and flowchart solution for PROG101 Assignment 1.
+
+
