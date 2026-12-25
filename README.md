@@ -32,7 +32,7 @@ The proposed system allows a community member to submit a report containing the 
 
 The flowchart below illustrates the logical steps for managing waste and preventing illegal dumping.
 
-![Waste Management Flowchart](Screenshot%202026-12-25%2020%3A00.20png)
+![Flowchart Solution](<Screenshot 2026-12-25 20.00.20.png>)
 
 ## 7. Rationale
 
