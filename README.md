@@ -9,7 +9,7 @@ This project is designed to address community waste management problems and ille
 
 ## 1. Pseudocode Solution
 
-![Community Waste Management Pseudocode](pseudocode.png)
+![Community Waste Management Pseudocode](Pseudocode.png)
 ## 2. Flowchart Solution
 
 The flowchart below illustrates the system.
