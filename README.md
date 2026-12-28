@@ -80,3 +80,4 @@ END
 The flowchart below illustrates the system.
 
 ![Community Waste Management Flowchart](Screenshot%202026-12-26%2021.32.39.png)
+
