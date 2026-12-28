@@ -74,8 +74,9 @@ BEGIN
     UNTIL choice = 3
 
 END
-,,,
+```
+## 2. Flowchart Solution
 
-The flowchart below illustrates the steps and decisions involved in the Community Waste Management and Reporting System.
+The flowchart below illustrates the system.
 
-![Community Waste Management Flowchart](Screenshot%2026-12-26%21.32.39.png)
+![Community Waste Management Flowchart](Screenshot%202026-12-26%2021.32.39.png)
